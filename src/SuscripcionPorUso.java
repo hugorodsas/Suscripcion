@@ -1,4 +1,6 @@
+//Clase que extiende de suscripcion
 public class SuscripcionPorUso extends Suscripcion{
+    //Creamos las variables, el constructor y los getters y los setters
     private int gigasConsumidos;
     private double precioPorGiga;
 
@@ -21,7 +23,7 @@ public class SuscripcionPorUso extends Suscripcion{
         }
         this.precioPorGiga = precioPorGiga;
     }
-
+    //Sobreescribimos el metodo
     @Override
     public double calcularCuotaMensual() {
         double cuotaMensual;
