@@ -1,5 +1,6 @@
 public class Main{
 static void main() {
+    //Hacemos el main
     double suma = 0;
     Suscripcion [] suscripcion = {
         new SuscripcionFija("Ana",243.54),
